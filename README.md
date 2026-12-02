@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Ktktkte/make-fun-air-sama-20261202/rank.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
 [![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Ktktkte/make-fun-air-sama-20261202/reward.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
 
-Satu baris jawaban: apakah semua air sama? H2O boleh sama, nasibnya tidak pernah sama.
+Satu baris jawaban: apakah semua air sama? Air zamzam diminum sambil berdoa, air got dibuang sambil menutup hidung — sama-sama H2O, beda kelas di mata manusia.
 
 ## Run it
 
